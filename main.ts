@@ -507,7 +507,7 @@ function solvesCube(cube, moves) {
  * mid-search we keep the best solution found. The budget is counted in nodes, never in
  * wall-clock time, so runs are deterministic.
  */
-const IMPROVE_BUDGET = 10000000; // nodes per cube for phase B (tuned by local measurement)
+const IMPROVE_BUDGET = 30000000; // nodes per cube for phase B (tuned by local measurement)
 
 function solveCube(cube, facelets) {
   if (isSolved(cube)) return [];
